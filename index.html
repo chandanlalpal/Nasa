@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NASA APOD Viewer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body >
+    <div class="container">
+        <h1 id="apod-title">Picture On</h1>
+        <img id="apod-image" src="" alt="APOD Image">
+        <h2>Deep Field: <span id="apod-object">Loading...</span></h2>
+        <p id="apod-description">Select a date to view the Astronomy Picture of the Day.</p>
+
+        <div class="search-section">
+            <h2>Search for a Picture of the Day</h2>
+            <label for="apod-date">Select a date:</label>
+            <input type="date" id="apod-date">
+            <button id="search-btn">Search</button>
+        </div>
+
+        <div class="previous-searches">
+            <h2>Previous Searches</h2>
+            <ul id="search-list"></ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
